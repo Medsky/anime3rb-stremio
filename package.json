@@ -1,13 +1,11 @@
 {
-  "name": "anime3rb-stremio-addon",
-  "version": "0.1.0",
+  "name": "anime3rb-stremio-worker",
+  "version": "0.2.0",
   "private": true,
-  "description": "Unofficial Stremio catalog addon for public Anime3rb pages",
-  "main": "addon.js",
-  "scripts": { "start": "node addon.js" },
-  "engines": { "node": ">=18" },
-  "dependencies": {
-    "cheerio": "^1.0.0",
-    "stremio-addon-sdk": "^1.6.10"
+  "scripts": {
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
   }
 }
